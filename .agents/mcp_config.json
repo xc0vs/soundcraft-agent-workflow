@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "soundcraft": {
+      "command": "C:\\Program Files\\ArtCraft\\SoundCraft\\soundcraft-cli.exe",
+      "args": ["mcp", "--connect", "7801"]
+    }
+  }
+}

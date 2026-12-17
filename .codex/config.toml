@@ -1,0 +1,4 @@
+[mcp_servers.soundcraft]
+command = 'C:\Program Files\ArtCraft\SoundCraft\soundcraft-cli.exe'
+args = ["mcp", "--connect", "7801"]
+tool_timeout_sec = 120

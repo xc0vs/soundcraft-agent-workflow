@@ -1,0 +1,34 @@
+# User media & tracks (keep empty folder structure)
+raw_audio/*
+!raw_audio/shared/
+raw_audio/shared/*
+!raw_audio/shared/.gitkeep
+
+work/*
+!work/tracks/
+work/tracks/*
+!work/tracks/.gitkeep
+
+# SoundCraft sessions, audio & MIDI
+*.scraft
+*.wav
+*.mp3
+*.flac
+*.aiff
+*.ogg
+*.m4a
+*.mid
+*.midi
+
+# Temp, logs & env
+*.log
+*.tmp
+.env
+.env.*
+
+# OS & editors
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
